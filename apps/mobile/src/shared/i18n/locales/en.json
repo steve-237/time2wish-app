@@ -1,0 +1,52 @@
+{
+  "common": {
+    "appName": "AppBoilerplate",
+    "ok": "OK",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "loading": "Loading…",
+    "error": "Something went wrong",
+    "retry": "Retry"
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "signOut": "Sign Out",
+    "signUp": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "alreadyHaveAccount": "Already have an account?",
+    "signOutConfirm": "Are you sure you want to sign out?"
+  },
+  "home": {
+    "title": "Home",
+    "welcome": "Welcome back!",
+    "items": "Items",
+    "noItems": "No items yet. Add one below!",
+    "addItem": "Add item",
+    "itemTitlePlaceholder": "What needs to be done?",
+    "deleteItemConfirm": "Delete this item?"
+  },
+  "profile": {
+    "title": "Profile",
+    "editProfile": "Edit Profile",
+    "displayName": "Display Name"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeSystem": "System"
+  },
+  "notifications": {
+    "permissionTitle": "Enable Notifications",
+    "permissionBody": "Stay up to date with the latest activity.",
+    "permissionDenied": "Notifications are disabled. Enable them in your device settings."
+  }
+}
